@@ -1,11 +1,11 @@
-# SENTINEL — SYSTEM ARCHITECTURE
+# FORJEN ZERO — SYSTEM ARCHITECTURE
 
 **Version:** 0.1.0
 **Status:** Initial Architecture Design
 
 ## 1. Architecture Overview
 
-Sentinel will operate as a centralized technology intelligence platform supported by web interfaces, desktop applications, and installable monitoring agents.
+FORJEN ZERO will operate as a centralized technology intelligence platform supported by web interfaces, desktop applications, and installable monitoring agents.
 
 The platform will collect authorized system information, analyze activity, identify problems, and provide recommendations or automated responses.
 
@@ -23,7 +23,7 @@ Provides a centralized interface for users and administrators to:
 
 ### 2.2 Desktop Application
 
-Provides local access to Sentinel features and communicates with the central platform.
+Provides local access to FORJEN ZERO features and communicates with the central platform.
 
 ### 2.3 Monitoring Agents
 
@@ -118,7 +118,7 @@ Stores:
 4. Relevant information is stored in the database.
 5. Intelligence services analyze the information.
 6. AI and machine learning identify patterns and potential problems.
-7. Sentinel generates alerts and recommendations.
+7. FORJEN ZERO generates alerts and recommendations.
 8. Approved response procedures are executed.
 9. Results are recorded and displayed in the dashboard.
 
@@ -135,7 +135,7 @@ Stores:
 
 ## 5. Long-Term Architecture Goals
 
-Sentinel should support:
+FORJEN ZERO should support:
 
 * Individual users.
 * Small businesses.
