@@ -1,18 +1,19 @@
 from datetime import datetime, timezone
 from uuid import UUID, uuid4
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
 from sqlalchemy import (
     Boolean,
     DateTime,
     ForeignKey,
     Index,
+    Integer,
     String,
     Text,
     UniqueConstraint,
     Uuid,
+    func,
 )
-
-from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
 
 # Base class for all FORJEN ZERO database models
@@ -74,6 +75,11 @@ class User(Base):
         nullable=False
     )
 
+    password_hash: Mapped[str | None] = mapped_column(
+    String(255),
+    nullable=True
+)
+
     full_name: Mapped[str] = mapped_column(
         String(150),
         nullable=False
@@ -88,6 +94,13 @@ class User(Base):
         Boolean,
         default=True
     )
+    
+    token_version: Mapped[int] = mapped_column(
+    Integer,
+    default=0,
+    server_default="0",
+    nullable=False
+)
 
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True),
@@ -227,4 +240,18 @@ class SecurityEvent(Base):
         Index("ix_security_events_organization", "organization_id"),
         Index("ix_security_events_severity", "severity"),
         Index("ix_security_events_occurred_at", "occurred_at"),
+    )
+
+class SystemBootstrap(Base):
+    __tablename__ = "system_bootstrap"
+
+    id: Mapped[int] = mapped_column(
+        Integer,
+        primary_key=True
+    )
+
+    completed_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
+        server_default=func.now(),
+        nullable=False
     )

@@ -11,6 +11,12 @@ class Settings(BaseSettings):
     # Database configuration
     DATABASE_URL: str | None = None
 
+    # Authentication Config
+    JWT_SECRET_KEY: str
+    JWT_ALGORITHM: str = "HS256"
+    ACCESS_TOKEN_EXPIRE_MINUTES: int = 30
+    BOOTSTRAP_SECRET: str | None = None
+
     # Configuration file settings
     model_config = SettingsConfigDict(
         env_file=".env",
@@ -21,3 +27,4 @@ class Settings(BaseSettings):
 
 # Create a centralized settings instance
 settings = Settings()
+
