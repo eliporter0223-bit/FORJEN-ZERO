@@ -2,45 +2,66 @@
 
 ### Universal AI-Powered Technology Intelligence Platform
 
-**Version:** 0.1.0
-**Status:** Initial Development
+**Version:** 0.1.0  
+**Status:** Actively in Development
 
 ## Overview
 
-FORJEN ZERO is an AI-powered technology intelligence platform designed
-to protect digital environments, improve technology experiences, and
-help organizations make smarter decisions.
+FORJEN ZERO is an AI-powered technology intelligence platform I am building to protect digital environments, improve technology experiences, and help organizations make smarter decisions.
 
-By combining cybersecurity monitoring, intelligent analytics, and
-automated insights, FORJEN ZERO aims to help individuals and
-organizations understand and improve their digital ecosystems.
+The long-term goal is to combine cybersecurity monitoring, intelligent analytics, and automated insights into one platform that can help individuals and organizations better understand and improve their digital environments.
 
 ## Core Divisions
 
 ### 1. Experience Intelligence
 
-* Identify recurring customer and user difficulties.
-* Monitor application errors and performance.
-* Analyze customer experience patterns.
-* Recommend improvements to simplify technology usage.
+Planned capabilities include:
+
+* Identifying recurring customer and user difficulties
+* Monitoring application errors and performance
+* Analyzing customer experience patterns
+* Recommending improvements to simplify technology usage
 
 ### 2. Security Intelligence
 
-* Detect suspicious activity and potential cyber threats.
-* Monitor systems, accounts, and networks.
-* Identify unusual behavior.
-* Recommend and execute authorized security responses.
+Planned capabilities include:
+
+* Detecting suspicious activity and potential cyber threats
+* Monitoring systems, accounts, and networks
+* Identifying unusual behavior
+* Recommending authorized security responses
 
 ### 3. Business Intelligence
 
-* Analyze recurring technology problems.
-* Identify operational inefficiencies.
-* Generate reports and recommendations.
-* Track improvements over time.
+Planned capabilities include:
 
-## Platform Architecture
+* Analyzing recurring technology problems
+* Identifying operational inefficiencies
+* Generating reports and recommendations
+* Tracking improvements over time
 
-FORJEN ZERO will consist of:
+## Current Development
+
+The current version of FORJEN ZERO is focused on building the backend foundation.
+
+Current development includes:
+
+* FastAPI backend
+* PostgreSQL database integration
+* User registration and login
+* JWT authentication
+* Admin and member roles
+* Role-based permissions
+* Organization support
+* Protected API routes
+* User management
+* Database migrations
+* Password hashing and token security
+* Authentication and permission testing
+
+## Planned Platform Architecture
+
+FORJEN ZERO is planned to include:
 
 * Web Dashboard
 * Desktop Monitoring Agents
@@ -53,12 +74,17 @@ FORJEN ZERO will consist of:
 
 ## Technology Stack
 
-Initial technologies under consideration:
+Technologies currently being used or planned for the project include:
 
 * Python
 * FastAPI
 * PostgreSQL
-* HTML, CSS, JavaScript
+* SQLAlchemy
+* Pydantic
+* JWT Authentication
+* Alembic
+* Pytest
+* HTML, CSS, and JavaScript
 * Scikit-learn
 * Docker
 * Git and GitHub
@@ -68,10 +94,10 @@ Initial technologies under consideration:
 1. Develop a reliable monitoring platform.
 2. Integrate machine learning for anomaly detection.
 3. Build cybersecurity detection capabilities.
-4. Implement automated notifications and remediation.
+4. Implement notifications and authorized response features.
 5. Develop customer experience analytics.
 6. Make FORJEN ZERO accessible to individuals and organizations.
 
 ## Long-Term Vision
 
-Create a universal technology intelligence platform that makes digital environments safer, more reliable, and easier for everyone to use.
+Create a universal technology intelligence platform that makes digital environments safer, more reliable, and easier to understand and manage.
